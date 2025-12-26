@@ -1,0 +1,16 @@
+# IDE files (Visual Studio / VS Code)
+.vs/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local env files
+.env.local
+
+# Logs
+npm-debug.log*
